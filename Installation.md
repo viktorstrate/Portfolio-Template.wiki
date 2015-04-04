@@ -4,7 +4,9 @@
 
 IMPORTANT:
 You need to have mysqlite installed with your php, to install it in linux run this command:
+    
     sudo apt-get install php5-sqlite
+
 it's called _pdo_mysql_ too.
 
 # Configuring
