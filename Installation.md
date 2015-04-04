@@ -6,6 +6,7 @@
 * Go to the website and add **/admin** to the end of the url.
 ![Go to url](https://cloud.githubusercontent.com/assets/4233458/6994595/8212a148-db1f-11e4-9667-95a80dbaaf5f.jpg)
 * Login with the username **admin** and password **admin**.
+
 ## Regions
 * Go to regions, by pressing the region button.
 ![Go to regions](https://cloud.githubusercontent.com/assets/4233458/6994596/8214052e-db1f-11e4-804f-550c98b040d0.jpg)
