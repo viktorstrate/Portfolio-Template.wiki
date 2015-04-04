@@ -2,6 +2,11 @@
 1. Download the latest relase [here](https://github.com/viktorstrate/Portfolio-Template/releases/latest).
 2. Extract it and put it on a web server
 
+IMPORTANT:
+You need to have mysqlite installed with your php, to install it in linux run this command:
+    sudo apt-get install php5-sqlite
+it's called _pdo_mysql_ too.
+
 # Configuring
 * Go to the website and add **/admin** to the end of the url.
 ![Go to url](https://cloud.githubusercontent.com/assets/4233458/6994595/8212a148-db1f-11e4-9667-95a80dbaaf5f.jpg)
