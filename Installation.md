@@ -43,6 +43,6 @@
 ![Press the little chain to select that category](https://cloud.githubusercontent.com/assets/4233458/6994708/ed3ed1b8-db23-11e4-9c6b-3344d958c5f8.jpg)
 * Click on the _Pick Media path_ to select a image for that item. When you're done press _Select_.
 ![Select image](https://cloud.githubusercontent.com/assets/4233458/6994705/ed2f1318-db23-11e4-9164-4d6bda96f665.jpg)
-* Click on the _Save_ button, to save the item.
 ![Choose the image](https://cloud.githubusercontent.com/assets/4233458/6994710/ed45f65a-db23-11e4-93e0-39d57a12876c.jpg)
+* Click on the _Save_ button, to save the item.
 ![Click save](https://cloud.githubusercontent.com/assets/4233458/6994711/ed46b464-db23-11e4-9470-5180b043870a.jpg)
