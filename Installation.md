@@ -23,6 +23,7 @@
 ## Collections / Images
 * Go to collections
 ![Go to collections](https://cloud.githubusercontent.com/assets/4233458/6994701/eceedb72-db23-11e4-8c86-ee2ec02efdfa.jpg)
+
 ### Add categories
 * Click on the _Category_ collection
 ![Category collection](https://cloud.githubusercontent.com/assets/4233458/6994702/ed05d4d0-db23-11e4-9020-6a064bd49387.jpg)
@@ -30,17 +31,18 @@
 ![Add entry](https://cloud.githubusercontent.com/assets/4233458/6994704/ed2cce00-db23-11e4-95ba-c2b29dfa590f.jpg)
 * Type in a name for the category, and press save.
 ![Set the name of the category](https://cloud.githubusercontent.com/assets/4233458/6994703/ed195442-db23-11e4-8033-10f069e01ef2.jpg)
+
 ### Add items to categories
 * Go to the collection page, and press the _Item_ collection
 ![Go to the item collection](https://cloud.githubusercontent.com/assets/4233458/6994707/ed3ec308-db23-11e4-81de-917d49b22e6b.jpg)
-* Press the **Add entry** button to add a new item, the items is shown if you click on a category on the homepage
+* Press the **Add entry** button to add a new item, the items is shown if you click on a category on the homepage.
 ![Add new item](https://cloud.githubusercontent.com/assets/4233458/6994706/ed3df0fe-db23-11e4-97f5-2ec5f6332dc9.jpg)
 * Set the name of the image, and add a description.
 * Press the blue chain icon to select which category the item is linked to.
 ![Click the blue chain](https://cloud.githubusercontent.com/assets/4233458/6994709/ed3f861c-db23-11e4-847a-1cfd01cbc676.jpg)
 ![Press the little chain to select that category](https://cloud.githubusercontent.com/assets/4233458/6994708/ed3ed1b8-db23-11e4-9c6b-3344d958c5f8.jpg)
-* Click on the _Pick Media path_ to select a image for that item. When you're done press _Select_
+* Click on the _Pick Media path_ to select a image for that item. When you're done press _Select_.
 ![Select image](https://cloud.githubusercontent.com/assets/4233458/6994705/ed2f1318-db23-11e4-9164-4d6bda96f665.jpg)
-* Click on the _Save_ button, to save the ite
-![Choose the image](https://cloud.githubusercontent.com/assets/4233458/6994710/ed45f65a-db23-11e4-93e0-39d57a12876c.jpg)m
+* Click on the _Save_ button, to save the item.
+![Choose the image](https://cloud.githubusercontent.com/assets/4233458/6994710/ed45f65a-db23-11e4-93e0-39d57a12876c.jpg)
 ![Click save](https://cloud.githubusercontent.com/assets/4233458/6994711/ed46b464-db23-11e4-9470-5180b043870a.jpg)
