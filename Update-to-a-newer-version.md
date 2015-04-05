@@ -1,0 +1,1 @@
+Just keep the _data_ and _admin_ folders, and replace everything else with the new version.
