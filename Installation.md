@@ -3,9 +3,9 @@
 2. Extract it and put it on a web server
 
 IMPORTANT:
-You need to have mysqlite installed with your php, to install it in linux run this command:
+You need to have mysqlite module installed along with php, to install it in linux run this command:
     
-    sudo apt-get install php5-sqlite
+    sudo apt-get install php-sqlite3
 
 it's called _pdo_mysql_ too.
 
